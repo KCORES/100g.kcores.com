@@ -19,18 +19,18 @@ Mellanox（Nvidia）のネットワークカードは多数のモデルがあり
 
 
 
-| Type (MPN)                   | ECCN    | Generation             | Max Network Speed   | Interface Type               | Supported Speeds [GbE/Infiniband]             | Host Interface [PCIe]                             | Frator         | Comment                                   |
+| Type (MPN)                   | ECCN    | Generation             | Max Network Speed   | Interface Type               | Supported Speeds [GbE/Infiniband]             | Host Interface [PCIe]                             | Form Factor    | Comment                                   |
 |------------------------------|---------|------------------------|---------------------|------------------------------|-----------------------------------------------|---------------------------------------------------|----------------|-------------------------------------------|
-| MFM1T02A-SR                  |         | ConnectX-2 EN          | 10 GbE              | 2 x SR Module                | 1/10                                          | Gen 2.0 x8                                        | PCIE HHHL (Height ) | |
-| MFM1T02A-LR                  |         | ConnectX-2 EN          | 10 GbE              | 2 x LR Module                | 1/10                                          | Gen 2.0 x8                                        | PCIE HHHL (Height ) | |
+| MHZH29B-XTR                  |         | ConnectX-2 VPI         | 10 GbE/QDR IB       | 1 x QSFP + 1 x SFP+          | 1/10/SDR/DDR/QDR                              | Gen 2.0 x8                                        | PCIE HHHL           |  |
+| MNPH29D-XTR                  |         | ConnectX-2 EN          | 10 GbE              | 2 x SFP+                     | 1/10                                          | Gen 2.0 x8                                        | PCIE HHHL           |  |
 | MCX311A-XCAT                 |         | ConnectX-3 EN          | 10 GbE              | 1 x SFP+                     | 1/10                                          | Gen 3.0 x4                                        | PCIE HHHL (Height 5.4cm) | | 
 | MCX312A-XCBT                 |         | ConnectX-3 EN          | 10 GbE              | 2 x SFP+                     | 1/10                                          | Gen 3.0 x8                                        | PCIE HHHL (Height 6.9cm) | | 
 | MCX313A-BCBT                 |         | ConnectX-3 EN          | 56 GbE              | 1 x QSFP+                    | 1/10/40/56                                    | Gen 3.0 x8                                        | PCIE HHHL (Height 5.2cm) | | 
 | MCX314A-BCBT                 |         | ConnectX-3 EN          | 56 GbE              | 2 x QSFP+                    | 1/10/40/56                                    | Gen 3.0 x8                                        | PCIE HHHL (Height 6.9cm) | | 
 | MCX353A-QCBT                 |         | ConnectX-3 VPI         | 10GbE/QDR IB        | 1 x QSFP+                    | 1/10/SDR/DDR/QDR                              | Gen 3.0 x8                                        | PCIE HHHL (Height 5.2cm) | |
 | MCX354A-QCBT                 |         | ConnectX-3 VPI         | 10GbE/QDR IB        | 2 x QSFP+                    | 1/10/SDR/DDR/QDR                              | Gen 3.0 x8                                        | PCIE HHHL (Height 6.9cm) | |
-| MCX353A-FCBT                 |         | ConnectX-3 VPI         | 56 GbE/EDR IB       | 1 x QSFP+                    | 1/10/40/56/SDR/DDR/QDR/FDR                    | Gen 3.0 x8                                        | PCIE HHHL (Height 5.2cm) | |
-| MCX354A-FCBT                 |         | ConnectX-3 VPI         | 56 GbE/EDR IB       | 2 x QSFP+                    | 1/10/40/56/SDR/DDR/QDR/FDR                    | Gen 3.0 x8                                        | PCIE HHHL (Height 6.9cm) | |
+| MCX353A-FCBT                 |         | ConnectX-3 VPI         | 56 GbE/FDR IB       | 1 x QSFP+                    | 1/10/40/56/SDR/DDR/QDR/FDR                    | Gen 3.0 x8                                        | PCIE HHHL (Height 5.2cm) | |
+| MCX354A-FCBT                 |         | ConnectX-3 VPI         | 56 GbE/FDR IB       | 2 x QSFP+                    | 1/10/40/56/SDR/DDR/QDR/FDR                    | Gen 3.0 x8                                        | PCIE HHHL (Height 6.9cm) | |
 | MCX353A-FCCT                 |         | ConnectX-3 Pro VPI     | 56 GbE              | 1 x QSFP+                    | 1/10/40/56                                    | Gen 3.0 x8                                        | PCIE HHHL (Height 5.3cm) | |
 ......
 
